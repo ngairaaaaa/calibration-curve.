@@ -1,0 +1,5 @@
+sample_id,absorbance,concentration_mg_L,in_range
+Sample A,0.153,2.87,True
+Sample B,0.298,5.69,True
+Sample C,0.412,7.91,True
+Sample D,0.675,13.03,False
